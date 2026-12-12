@@ -9,6 +9,7 @@ Hola. Aquí está todo lo que necesitas para manejar tu cuenta. No tienes que sa
 3. **Mensajes y ventas:** `02-funnel-y-mensajes.md`. Las respuestas ya están escritas, solo copias y pegas.
 4. **Anuncios:** `03-meta-anuncios-tutorial.md` y `04-campana-piloto.md`. Tú revisas con tu hijo cada día al principio.
 5. **Preguntas listas:** `prompts-para-claude.md`. Si no sabes qué hacer, copia la pregunta, pégala en Claude y ya.
+6. **Cómo pedir ayuda:** `acompanamiento.md`. Aquí aprendes a tomar capturas y cuándo mandarlas.
 
 ## Tu rutina diaria (5 minutos)
 
