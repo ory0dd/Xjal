@@ -15,7 +15,7 @@ Esta carpeta es el lugar donde tu mamá encuentra todo lo que necesita. Se usa e
 | Claude | Ideas, textos, guiones y respuestas guardadas |
 | Meta Business Suite | Publicar, programar y ver resultados |
 | Meta anuncios (Ads Manager) | Campañas pagadas, con presupuesto tope |
-| Tu página de venta | Donde se compra el curso |
+| Tu página (solo información) | Describe el curso; la compra se cierra por mensaje |
 
 Canva no se usa en el piloto. Zernio, Higgsfield y las herramientas de edición automatizada se evalúan después de la primera venta.
 

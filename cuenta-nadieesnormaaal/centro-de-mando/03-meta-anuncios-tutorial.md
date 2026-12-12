@@ -22,7 +22,7 @@ Tutorial para que tu mamá entienda y maneje una campaña. Las pantallas de Meta
 ## Pasos para crear una campaña
 
 1. Abrir **Meta Ads Manager** desde el Business Manager.
-2. Elegir el objetivo: **ventas** (si el enlace lleva a la página de compra) o **tráfico** (si el objetivo es que hagan clic).
+2. Elegir el objetivo: **mensajes** (la venta se cierra por mensaje directo, que es el flujo del piloto). Usar **ventas** solo si más adelante hay página con botón de pago.
 3. Elegir la publicación que se va a promover.
 4. Definir el público: edad, zona (Escobedo y alrededores para el piloto) e intereses relacionados con el tema del curso.
 5. Definir el presupuesto diario (el tope que tú autorizaste).

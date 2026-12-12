@@ -15,7 +15,7 @@ Primera campaña con dinero tuyo. Tu mamá la opera los primeros días con tu su
 ## Qué se promociona
 
 - Un video publicitario de 15 a 30 segundos (ver `01-tipos-de-publicacion.md`).
-- Enlace a la página de compra del curso.
+- Enlace a la página de información del curso. La compra se cierra por mensaje directo.
 
 ## Calendario de la campaña
 
