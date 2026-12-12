@@ -31,6 +31,7 @@ Que la cuenta genere ingresos de forma constante, con poca supervisión, y que t
 - `herramientas.md`: qué hace cada herramienta y qué hay que verificar antes de contratar.
 - `ruta-aprendizaje.md`: qué aprende tu mamá y en qué orden.
 - `acuerdo-licencia-borrador.md`: borrador de la licencia de reventa, para revisar juntos.
+- `productos.md`: catálogo de productos (plantilla, cursos y comunidades), orden de lanzamiento y riesgos.
 - `calendario-4-semanas.md`: plan de arranque.
 
 ## Reglas que no se negocian

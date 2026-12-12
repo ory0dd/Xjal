@@ -8,7 +8,7 @@
 
 ## 1. Objeto
 
-El licenciante otorga a la licenciataria un permiso **no exclusivo** para vender el acceso al taller de conexión emocional, en los términos de este documento.
+El licenciante otorga a la licenciataria un permiso **no exclusivo** para vender los productos listados en el Anexo A (`productos.md`), en los términos de este documento. Los productos se activan uno por uno, por escrito, conforme a la sección de lanzamiento del anexo.
 
 ## 2. Precio
 
