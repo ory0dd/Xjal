@@ -1,0 +1,17 @@
+{
+  "titulo": "Capas",
+  "formato": { "ancho": 1080, "alto": 1920, "fps": 30 },
+  "duracion_total_s": 48,
+  "escenas": [
+    { "id": "s1", "inicio": 0.0,  "fin": 6.0,  "voz": "Hay una ciudad que nadie ha visto. Sus colinas son de papel y se despiertan con el sol." },
+    { "id": "s2", "inicio": 6.0,  "fin": 12.0, "voz": "Dentro vive una mujer que, cada mañana, dobla flores con las cartas que nunca envió." },
+    { "id": "s3", "inicio": 12.0, "fin": 18.0, "voz": "Cada capa de la ciudad es algo que no dijo." },
+    { "id": "s4", "inicio": 18.0, "fin": 25.0, "voz": "Algunas son hermosas. Otras pesan más de lo que parece." },
+    { "id": "s5", "inicio": 25.0, "fin": 32.0, "voz": "La carta más antigua sigue cerrada. Nunca llegó a nadie." },
+    { "id": "s6", "inicio": 32.0, "fin": 39.0, "voz": "Al abrirla, la ciudad se vuelve océano.", "corte_seco": true },
+    { "id": "s7", "inicio": 39.0, "fin": 44.0, "voz": "Y el océano, cielo." },
+    { "id": "s8", "inicio": 44.0, "fin": 48.0, "voz": "Doblar también es soltar. La última capa queda en blanco." }
+  ],
+  "transicion": { "tipo": "fundido", "duracion_s": 0.3 },
+  "voz": { "estado": "no generada", "requiere_confirmacion_creditos": true }
+}
