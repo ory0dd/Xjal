@@ -25,9 +25,9 @@ La licenciataria conserva el 100 por ciento de los ingresos netos de cada venta.
 
 ## 5. Atención al cliente
 
-- La licenciataria responde dudas sobre compra, pago y entrega de acceso.
-- El licenciante responde dudas sobre el contenido del taller.
-- Reembolsos: [quién autoriza] y [quién los paga].
+- La licenciataria atiende todas las ventas que haga desde la cuenta `nadieesnormaaal`: dudas de compra, pago, entrega de acceso y **reembolsos**, y asume su costo.
+- El licenciante atiende las ventas que haga desde su propia cuenta y su propio canal, con las mismas responsabilidades.
+- Cada parte responde por el contenido del taller ante dudas de fondo, pero no por las ventas de la otra.
 
 ## 6. Reglas de comunicación
 

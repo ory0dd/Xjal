@@ -8,7 +8,7 @@ Flujo de principio a fin, desde la creación del contenido hasta la venta.
 2. **Método de pago de anuncios.** Se decide quién lo paga y con qué tarjeta. Recomendado: una tarjeta con límite fijo, separada de tu cuenta personal.
 3. **Enlace de venta.** Tu página o tu método de cobro actual. Ella no crea cobros nuevos.
 4. **Documento de acceso.** Un archivo con el taller y un enlace de acceso que se envía solo después de confirmar el pago.
-5. **Política de dudas y reembolsos.** Por escrito, antes de publicar.
+5. **Política de dudas y reembolsos.** Por escrito, antes de publicar. Cada quien atiende y paga los reembolsos de sus propias ventas.
 
 ## Fase 2: Producción de contenido (recurrente)
 

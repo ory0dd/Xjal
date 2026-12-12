@@ -21,8 +21,8 @@ Que la cuenta genere ingresos de forma constante, con poca supervisión, y que t
 
 | Persona | Responsabilidad |
 |---|---|
-| Tú | Creas el producto, das el acceso, defines reglas, revisas contenido los primeros meses, atiendes dudas sobre el contenido y reembolsos. |
-| Tu mamá | Gestiona la cuenta, crea y publica contenido, contesta mensajes, cobra y entrega accesos, administra sus anuncios. |
+| Tú | Creas el producto, das el acceso, defines reglas, revisas contenido los primeros meses, atiendes tus propias ventas y reembolsos. |
+| Tu mamá | Gestiona la cuenta, crea y publica contenido, contesta mensajes, cobra y entrega accesos, administra sus anuncios, atiende y paga los reembolsos de sus propias ventas. |
 | Claude (asistente) | Ayuda a armar guiones, textos, calendario, reglas y documentación. |
 
 ## Archivos de este proyecto
