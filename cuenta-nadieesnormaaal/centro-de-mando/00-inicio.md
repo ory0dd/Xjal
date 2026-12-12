@@ -1,6 +1,6 @@
 # Centro de mando
 
-Esta carpeta es el lugar donde tu mamá encuentra todo lo que necesita. Se usa en este orden.
+Esta carpeta es el lugar donde ella encuentra todo lo que necesita. Empieza por `LEEME-PRIMERO.md`.
 
 ## Objetivo del piloto (30 días)
 
