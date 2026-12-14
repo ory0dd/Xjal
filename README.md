@@ -15,6 +15,10 @@ corto/
   produccion.md            Pipeline paso a paso, revisión, render y entrega
 ```
 
+## Subapartados
+
+- `monetizacion-app/`: cómo convertir la app de portafolio de inversiones en ingresos (opciones, riesgos y plan de 30 días).
+
 ## Estado
 
 - Concepto, guion, tiempos y dirección de arte: **borrador listo para revisar**.
