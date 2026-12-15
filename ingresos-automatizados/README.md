@@ -38,3 +38,35 @@ La automatización **no crea demanda**. Solo ahorra tiempo en algo que alguien y
 - [ ] Definir precio tentativo con base en horas de producción (ver `negocio/modelo-de-negocio.md`).
 - [ ] Revisar licencias de música y tipografías de los cortos.
 - [ ] Confirmar con tu colegio las reglas para productos de autoayuda o con comunidad.
+
+## Otras industrias con negocios automatizados
+
+Ideas fuera de lo que ya tienes en el repo. Ninguna está validada en el mercado mexicano.
+
+| # | Industria / modelo | Qué se automatiza | Cómo cobra | Estrés aproximado | Primer paso |
+|---|---|---|---|---|---|
+| 1 | **Automatización para pequeños negocios** (Make, Zapier, n8n, WhatsApp) | Respuestas, cotizaciones, facturas, recordatorios, inventario sencillo. | Instalación única más mensualidad de mantenimiento. | Bajo a medio si cada proyecto tiene alcance escrito. | Automatizar un proceso de un negocio conocido y medir horas ahorradas. |
+| 2 | **Herramienta pequeña para un nicho** (micro-SaaS) | Un solo problema bien resuelto: calculadora, conversor, generador de documentos. | Suscripción mensual o pago único. | Medio; el mantenimiento crece con los usuarios. | Buscar quejas repetidas en foros o grupos del nicho antes de programar. |
+| 3 | **Mantenimiento web para pymes** | Páginas, actualizaciones, respaldos y reportes de visitas. | Plan mensual por cliente. | Bajo si el servicio está definido. | Ofrecer el plan a 3 negocios de tu entorno. |
+| 4 | **Productos digitales en marketplaces** (plantillas, hojas de cálculo, kits) | Entrega automática del archivo. | Pago único por producto. | Bajo una vez publicado; el trabajo inicial es alto. | Publicar 5 productos del mismo nicho y medir cuál se vende. |
+| 5 | **Sitios de contenido o afiliados** | Publicación programada de artículos y enlaces. | Comisiones por venta o publicidad. | Bajo después del arranque, pero tarda meses. | Elegir un nicho sin mucha competencia y escribir 20 artículos. |
+| 6 | **Respuestas automáticas para clínicas, restaurantes o tiendas** | Citas, preguntas frecuentes y reservaciones por WhatsApp. | Mensualidad por negocio. | Medio; depende del soporte. | Demo gratis a 2 negocios y medir mensajes atendidos. |
+
+## Lo que tienen en común los que sí funcionan
+
+- **Resuelven un dolor concreto y medible** (tiempo, dinero o clientes perdidos). No venden "automatización" en general.
+- **Cobran por resultado o por mantenimiento**, no solo por horas.
+- **Tienen alcance escrito**: qué incluye y qué no, para no cargar trabajo sin cobrar.
+
+## Lo que suele salir mal
+
+- Elegir un nicho porque "gana mucho" sin validar que alguien pague.
+- Dropshipping o reventa de inventario: margen bajo y mucho estrés operativo.
+- Depender de un solo canal (una red social o un marketplace) que puede cambiar sus reglas.
+- Prometer ingreso pasivo: casi todo requiere mantenimiento y tiempo al inicio.
+
+## Recomendación para bajo estrés
+
+La opción más equilibrada suele ser **la 1 o la 3**: servicios de automatización o mantenimiento con mensualidad y alcance definido. Son ingresos recurrentes, se pueden vender a negocios cercanos y el trabajo es predecible. El ingreso es más bajo al principio, pero es más estable.
+
+**Ingreso pasivo real** (productos digitales, sitios de contenido) tarda de 6 a 18 meses en dar resultados constantes. Conviene pensarlo como segunda capa, no como primera.
