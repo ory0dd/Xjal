@@ -19,6 +19,7 @@ corto/
 
 - `monetizacion-app/`: cómo convertir la app de portafolio de inversiones en ingresos (opciones, riesgos y plan de 30 días).
 - `trading-bot/`: qué es el trading automatizado, qué esperar, conceptos clave y ruta de aprendizaje antes de usar dinero real.
+- `ingresos-automatizados/`: ideas de ingreso automatizado a partir de lo que ya tienes en el repo.
 - `pendientes-cuenta-mama/`: lista única de pendientes para arrancar la cuenta `nadieesnormaaal`.
 
 ## Estado
