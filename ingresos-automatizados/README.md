@@ -70,3 +70,33 @@ Ideas fuera de lo que ya tienes en el repo. Ninguna está validada en el mercado
 La opción más equilibrada suele ser **la 1 o la 3**: servicios de automatización o mantenimiento con mensualidad y alcance definido. Son ingresos recurrentes, se pueden vender a negocios cercanos y el trabajo es predecible. El ingreso es más bajo al principio, pero es más estable.
 
 **Ingreso pasivo real** (productos digitales, sitios de contenido) tarda de 6 a 18 meses en dar resultados constantes. Conviene pensarlo como segunda capa, no como primera.
+
+## Nichos menos conocidos (por validar)
+
+Mercados poco visibles para el público general, donde suele haber trámites repetitivos y poca competencia de software. Ninguno está validado.
+
+| # | Nicho | Dolor típico | Qué se automatiza | Cobro posible | Primer paso |
+|---|---|---|---|---|---|
+| 1 | **Conciliación de facturas (CFDI) para despachos contables chicos** | Cruzar facturas del SAT con los registros, a mano y cada mes. | Descarga, cruce y reporte de discrepancias. | Mensualidad por despacho. | Preguntar a 3 contadores cuánto tiempo les toma hoy. |
+| 2 | **Licitaciones y compras de gobierno** | Revisar convocatorias, fechas y requisitos sin perder ninguna. | Alertas de convocatorias relevantes y checklist de documentos. | Suscripción por empresa. | Revisar convocatorias públicas y ver qué requisitos se repiten. |
+| 3 | **Gestión de pedidos para laboratorios dentales o talleres** | Pedidos por WhatsApp, fechas de entrega y cobros pendientes. | Registro de pedidos, recordatorios y estado de cobro. | Mensualidad por taller. | Hablar con un laboratorio conocido y medir cuántos pedidos pierden al mes. |
+| 4 | **Control de cuentas para bodegas o distribuidores pequeños** | Inventario en hojas de cálculo y pedidos mal capturados. | Plantilla con alertas de faltantes y reporte semanal. | Pago único o mensual. | Pedir a un distribuidor su hoja actual y automatizar lo repetitivo. |
+| 5 | **Seguimiento de documentos para trámites** (permisos, licencias municipales) | Renovaciones que se pasan de fecha y papeles incompletos. | Recordatorios y checklist por tipo de trámite. | Suscripción por despacho o pyme. | Listar los 5 trámites que más se repiten en un negocio conocido. |
+| 6 | **Reportes de producción para cooperativas o agrícolas pequeños** | Registros en papel o WhatsApp que nadie consolida. | Captura simple y reporte mensual. | Mensualidad por cooperativa. | Visitar una cooperativa o un grupo de productores y ver cómo registran hoy. |
+
+## Lo que tienen en común
+
+- **El cliente ya paga a alguien para hacerlo a mano**, así que el valor es claro.
+- **El cliente es un negocio, no una persona**, lo que facilita cobrar mensualidades.
+- **Los trámites se repiten**, así que el software se usa todos los meses.
+
+## Límites que no se cruzan
+
+- **Datos personales:** no compres ni vendas bases de datos de personas. Aplica la LFPDPPP.
+- **Scraping:** no extraigas datos de sitios en contra de sus términos o de forma que los sature.
+- **Promesas de resultado** o reseñas falsas.
+- **Esquemas de reclutamiento** o apuestas, aunque se presenten como negocio automatizado.
+
+## Siguiente paso
+
+Elige **un nicho** y busca **tres personas** que trabajen en él y te cuenten su proceso actual. Si no puedes hablar con nadie del nicho, no lo elijas todavía.
