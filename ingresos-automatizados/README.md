@@ -100,3 +100,18 @@ Mercados poco visibles para el público general, donde suele haber trámites rep
 ## Siguiente paso
 
 Elige **un nicho** y busca **tres personas** que trabajen en él y te cuenten su proceso actual. Si no puedes hablar con nadie del nicho, no lo elijas todavía.
+
+## Más nichos (por validar)
+
+| # | Nicho | Dolor típico | Qué se automatiza | Cobro posible | Primer paso |
+|---|---|---|---|---|---|
+| 1 | **Administración de condominios** | Avisos de cuotas, reportes de mantenimiento y actas que se pierden en grupos de WhatsApp. | Tickets de mantenimiento, recordatorios de cuotas y reportes para asambleas. | Mensualidad por condominio o por administrador. | Hablar con un administrador de condominios conocido y listar sus quejas más frecuentes. |
+| 2 | **Cobranza de rentas** (departamentos y locales) | Pagos atrasados, recordatorios hechos a mano y estados de cuenta confusos. | Recordatorios respetuosos, estados de cuenta y registro de pagos. | Mensualidad por arrendador. | Revisar cómo cobra un arrendador pequeño hoy. Sin hostigamiento ni datos fuera de lo necesario. |
+| 3 | **Inspecciones de flotillas** (taxis, reparto, transporte escolar) | Revisiones de vehículos en papel, sin historial ni alertas de vencimiento. | Checklist digital, fotos, alertas de revisión y reporte por unidad. | Mensualidad por flotilla. | Acompañar una inspección real y medir cuánto tiempo toma. |
+| 4 | **Catálogos y fichas técnicas para distribuidores de refacciones** | Catálogos en PDF desactualizados y consultas repetidas por WhatsApp. | Catálogo en línea que se genera desde una hoja de cálculo. | Mensualidad o pago por catálogo. | Preguntar a un distribuidor cuántas veces al día le piden la misma ficha. |
+| 5 | **Cotizaciones para proveedores de escuelas** (uniformes, papelería, material) | Cotizaciones armadas a mano, con precios y fechas que cambian. | Plantilla de cotización con precios actualizados y seguimiento de pedidos. | Mensualidad o comisión por pedido. | Hablar con un proveedor escolar y medir cuántas cotizaciones hace al mes. |
+| 6 | **Gestión de rentas vacacionales** (anfitriones locales) | Mensajes repetidos, limpieza que no se coordina y reservas duplicadas. | Respuestas automáticas, calendario de limpieza y alertas de reservas. | Mensualidad por propiedad. | Pedir a un anfitrión su lista de mensajes repetidos y automatizar esas respuestas. |
+
+## Recordatorio
+
+Los mismos límites de la sección anterior aplican aquí: nada de datos personales comprados, nada de hostigamiento en cobranza y nada de promesas de resultados. Antes de vender a cualquiera de estos nichos, revisa con un abogado el manejo de datos de los clientes y de sus clientes.
