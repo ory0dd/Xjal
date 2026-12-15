@@ -81,3 +81,41 @@ Apartado de estudio para entender si y cómo automatizar operaciones de inversi�
 - [ ] Límite de pérdida diaria y botón de apagado.
 - [ ] Revisión fiscal con contador.
 - [ ] Capital que puedes perder sin cambiar tu vida.
+
+## 10. Plan con 500 pesos al mes y 2 horas a la semana
+
+Punto de partida realista. Antes de automatizar compras y ventas, hay que medir si la regla gana después de costos.
+
+- **Aportación:** 500 MXN al mes. Son 6,000 MXN al año. Con este monto, **la comisión por operación pesa mucho**: una comisión fija de 20 MXN equivale a 4 % de cada aportación.
+- **Tiempo:** máximo 2 horas a la semana: 1 hora para estudiar o programar y 1 hora para revisar resultados.
+- **Lo que hay que verificar antes de cualquier compra:** comisiones exactas del broker, si permite comprar fracciones de acción o ETF con montos pequeños, y si ofrece API para residentes de México.
+
+### Cómo usar el simulador
+
+El archivo `simulador.py` compara dos reglas con los mismos 500 MXN mensuales:
+
+1. **DCA:** compra con todo el efectivo al inicio de cada mes y nunca vende.
+2. **Cruce de medias:** invertido solo cuando la media de 20 días está arriba de la de 60 días; si no, en efectivo.
+
+```bash
+# Con un CSV de precios de cierre (columnas: date,close)
+python3 trading-bot/simulador.py --csv precios.csv --aporte 500 --comision 0.0025 --minimo 0
+
+# Ver el funcionamiento con datos sinteticos (no dicen nada del mercado real)
+python3 trading-bot/simulador.py --demo
+```
+
+El simulador **no envía órdenes ni se conecta a ningún broker**. Solo calcula qué habría pasado.
+
+### Lo que el simulador no modela todavía
+
+- Impuestos sobre ganancias.
+- Diferencias entre precio de compra y precio de venta (spread) más allá de la comisión.
+- Días sin liquidez o cierres de mercado.
+- Dividendos.
+
+### Criterio para pasar a algo real
+
+- La regla gana más que DCA **después de costos**, en datos que no usaste para elegir las medias.
+- Lo mismo se repite en al menos 3 meses de paper trading.
+- Si no cumple, DCA simple sigue siendo la opción más sencilla y con menos riesgo de error.
