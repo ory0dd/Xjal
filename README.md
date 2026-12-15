@@ -18,6 +18,8 @@ corto/
 ## Subapartados
 
 - `monetizacion-app/`: cómo convertir la app de portafolio de inversiones en ingresos (opciones, riesgos y plan de 30 días).
+- `trading-bot/`: qué es el trading automatizado, qué esperar, conceptos clave y ruta de aprendizaje antes de usar dinero real.
+- `pendientes-cuenta-mama/`: lista única de pendientes para arrancar la cuenta `nadieesnormaaal`.
 
 ## Estado
 
